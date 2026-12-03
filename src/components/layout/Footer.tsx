@@ -12,6 +12,7 @@ const footerLinks = {
     { name: "Learning Paths", href: "/projects" },
     { name: "Mentorship", href: "/mentorship" },
     { name: "Internship", href: "/internship" },
+    { name: "Initiative", href: "/initiative" },
   ],
   getInvolved: [
     { name: "Become a Mentor", href: "/mentorship#become-mentor" },

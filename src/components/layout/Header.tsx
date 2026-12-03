@@ -11,6 +11,7 @@ const navigation = [
   { name: "Projects", href: "/projects", icon: null },
   { name: "Mentorship", href: "/mentorship", icon: null },
   { name: "Internship", href: "/internship", icon: null },
+  { name: "Initiative", href: "/initiative", icon: null },
   { name: "Contact", href: "/contact", icon: null },
 ];
 

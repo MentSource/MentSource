@@ -12,6 +12,7 @@ import GetInvolved from "./pages/GetInvolved";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import Internship from "./pages/Internship";
+import Initiative from "./pages/Initiative";
 import Documentation from "./pages/Documentation";
 import Resources from "./pages/Resources";
 
@@ -32,6 +33,7 @@ const App = () => (
             <Route path="/community" element={<GetInvolved />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/internship" element={<Internship />} />
+            <Route path="/initiative" element={<Initiative />} />
             <Route path="/documentation" element={<Documentation />} />
             <Route path="/resources" element={<Resources />} />
           </Route>
