@@ -1,15 +1,14 @@
 import { Heart, Users, Award, Globe } from "lucide-react";
-
-
 import hammedImg from "@/assets/hammed.jpg";
 import temitopeImg from "@/assets/temitope.jpg";
+import pecImg from "@/assets/pec.png";
 
 const team = [
   {
     name: "Peculiar C. Umeh",
     role: "Founder",
     bio: "Open-source advocate and community builder",
-    image: "pec.png",
+    image: pecImg,
   },
   {
     name: "Temitope Longe", 
