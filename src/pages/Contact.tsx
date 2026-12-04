@@ -15,8 +15,8 @@ const contactMethods = [
     icon: Mail,
     title: "Email Us",
     description: "For general inquiries",
-    value: "mentsource.1@gmail.com",
-    action: "mailto:mentsource.1@gmail.com",
+    value: "mentsourceinquiries@gmail.com",
+    action: "mailto:mentsourceinquiries@gmail.com",
   },
   {
     icon: MapPin,

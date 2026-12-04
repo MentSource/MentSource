@@ -1,4 +1,4 @@
-import { Github, Twitter, Linkedin, Instagram, Mail } from "lucide-react";
+import { Github, Linkedin, Instagram, Mail } from "lucide-react";
 import { navigateTo } from "@/lib/utils";
 
 const footerLinks = {

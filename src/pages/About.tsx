@@ -6,10 +6,10 @@ import temitopeImg from "@/assets/temitope.jpg";
 
 const team = [
   {
-    name: "",
+    name: "Peculiar C. Umeh",
     role: "Founder",
     bio: "Open-source advocate and community builder",
-    image: "",
+    image: "pec.png",
   },
   {
     name: "Temitope Longe", 
